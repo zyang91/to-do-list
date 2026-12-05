@@ -6,8 +6,8 @@
 - [ ] Literature review parking project (due 1-2 weeks)
 - [ ] Arena Project dwell time filter (due in 1 week)
 - [ ] Data finalized (city Archive due 1 week)
-- [ ] International development project 
+- [X] International development project 
 - [ ] International development project final policy brief
 
 
-- [ ] Grading
+- [X] Grading
